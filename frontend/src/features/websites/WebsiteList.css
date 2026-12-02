@@ -1,0 +1,108 @@
+.website-list {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0 24px 32px;
+  text-align: left;
+}
+
+.website-list__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.website-list__title {
+  margin: 0 0 4px;
+  font-size: 1.25rem;
+  color: var(--text-h);
+}
+
+.website-list__subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.website-list__count {
+  flex-shrink: 0;
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.website-list__card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.website-list__columns {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) 110px 130px 100px 130px;
+  gap: 16px;
+  padding: 12px 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+  background: rgba(128, 128, 128, 0.04);
+}
+
+.website-list__empty {
+  padding: 40px 20px;
+  text-align: center;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.website-list__empty-title {
+  margin: 0 0 6px;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.website-list__empty-text {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+@media (prefers-color-scheme: dark) {
+  .website-list__card {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  }
+}
+
+@media (max-width: 900px) {
+  .website-list__columns {
+    grid-template-columns: minmax(0, 1.8fr) 96px 110px 88px 110px;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+}
+
+@media (max-width: 640px) {
+  .website-list {
+    padding: 0 16px 24px;
+  }
+
+  .website-list__header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .website-list__columns {
+    display: none;
+  }
+}
